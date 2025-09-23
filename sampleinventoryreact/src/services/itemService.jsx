@@ -1,4 +1,6 @@
-const API_URL = "http://localhost:8081/api/items";
+import config from "../components/config";
+
+const API_URL = `${config.url}/api/items`;
 
 export const getAllItems = async () => {
   const response = await fetch(API_URL);
